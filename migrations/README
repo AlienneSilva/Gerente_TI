@@ -1,0 +1,54 @@
+Single-database configuration for Flask.
+
+
+Sistema:
+
+Gerenciamento de equipamentos de TI
+
+Primeira tela - login
+usuário e senha
+
+Menu
+
+Aba Equipamentos
+Cadastro do equipamento:
+-ID Gerado automático (chave primaria)
+-Tipo do equipamento - campo de seleção(celular, computador, NOTEBOOK)- Campo obrigatório
+-Data da compra
+-Número de serie - Campo obrigatório
+-Marca e modelo - Campo Obrigatório
+-Configuração do equipamento
+-MAC(se for computador) e IMEI (se for celular)
+
+Aba Usuários
+Cadastro do usuário
+-ID gerado automático -Campo Obrigatório (chave segundaria)
+-ID do equipamento vinculado ao usuário(esse campo vai gravar histórico de usuários vinculados ao equipamento)-Campo Obrigatório
+-nome -Campo Obrigatório
+-e-mail celular
+-e-mail corporativo -Campo Obrigatório
+-Numero de telefone corporativo/ramal -Campo Obrigatório
+-Data da inclusão
+-setor -Campo Obrigatório
+-função -Campo Obrigatório
+
+Aba Equipamentos de infra
+Cadastro equipamento de infraestrutura
+-ID Gerado automático (chave primaria)
+-Tipo do equipamento - campo de seleção(impressora, switch, servidor, Gateway, DVR)- Campo obrigatório
+-IP interno
+-IP externo
+-porta
+-usuário
+-senha
+
+Aba Administrador
+Cadastrar usuários administradores do sistema:
+-Nome
+-usuário
+-senha
+
+Aba Consultas
+Consultas de registros
+-id (campo digitável)
+-tipo (campo de seleção)

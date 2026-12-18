@@ -1,0 +1,33 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+Ambiente_Virtual-*/
+
+# Flask / Alembic / banco local
+instance/
+*.db
+*.sqlite3
+
+# IDEs e Windows
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+cat << 'EOF' > .gitignore
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+EOF
